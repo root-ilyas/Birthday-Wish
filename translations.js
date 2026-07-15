@@ -34,6 +34,10 @@ const translations = {
         'age-today': 'today!',
         'btn-replay': 'Replay Celebration',
         'btn-customize': 'Customize',
+        'btn-share': 'Share Link',
+        'toast-name-required': 'Please enter a name',
+        'toast-age-required': 'Please enter a valid age',
+        'toast-link-copied': 'Link copied to clipboard',
         'footer-message': 'Made with love 💖 just for you',
         
         // Birthday wishes
@@ -80,6 +84,10 @@ const translations = {
         'age-today': 'سال کے ہو رہے ہیں!',
         'btn-replay': 'جشن دوبارہ چلائیں',
         'btn-customize': 'تبدیل کریں',
+        'btn-share': 'لنک شیئر کریں',
+        'toast-name-required': 'براہ کرم نام درج کریں',
+        'toast-age-required': 'براہ کرم درست عمر درج کریں',
+        'toast-link-copied': 'لنک کاپی ہو گیا',
         'footer-message': 'محبت کے ساتھ آپ کے لیے بنایا گیا 💖',
         
         wishes: [
@@ -125,6 +133,10 @@ const translations = {
         'age-today': 'साल के हो रहे हैं!',
         'btn-replay': 'उत्सव फिर से चलाएं',
         'btn-customize': 'अनुकूलित करें',
+        'btn-share': 'लिंक साझा करें',
+        'toast-name-required': 'कृपया नाम दर्ज करें',
+        'toast-age-required': 'कृपया सही उम्र दर्ज करें',
+        'toast-link-copied': 'लिंक कॉपी हो गया',
         'footer-message': 'प्यार के साथ आपके लिए बनाया गया 💖',
         
         wishes: [
@@ -170,6 +182,10 @@ const translations = {
         'age-today': 'yaşına giriyorsun!',
         'btn-replay': 'Kutlamayı Tekrarla',
         'btn-customize': 'Özelleştir',
+        'btn-share': 'Bağlantıyı Paylaş',
+        'toast-name-required': 'Lütfen bir isim girin',
+        'toast-age-required': 'Lütfen geçerli bir yaş girin',
+        'toast-link-copied': 'Bağlantı kopyalandı',
         'footer-message': 'Senin için sevgiyle yapıldı 💖',
         
         wishes: [
@@ -215,6 +231,10 @@ const translations = {
         'age-today': 'hoy!',
         'btn-replay': 'Repetir Celebración',
         'btn-customize': 'Personalizar',
+        'btn-share': 'Compartir Enlace',
+        'toast-name-required': 'Por favor ingresa un nombre',
+        'toast-age-required': 'Por favor ingresa una edad válida',
+        'toast-link-copied': 'Enlace copiado',
         'footer-message': 'Hecho con amor 💖 solo para ti',
         
         wishes: [
@@ -260,6 +280,10 @@ const translations = {
         'age-today': 'сегодня!',
         'btn-replay': 'Повторить Празднование',
         'btn-customize': 'Настроить',
+        'btn-share': 'Поделиться ссылкой',
+        'toast-name-required': 'Пожалуйста, введите имя',
+        'toast-age-required': 'Пожалуйста, введите корректный возраст',
+        'toast-link-copied': 'Ссылка скопирована',
         'footer-message': 'Сделано с любовью 💖 специально для тебя',
         
         wishes: [
@@ -305,6 +329,10 @@ const translations = {
         'age-today': 'ans aujourd\'hui!',
         'btn-replay': 'Rejouer la Célébration',
         'btn-customize': 'Personnaliser',
+        'btn-share': 'Partager le lien',
+        'toast-name-required': 'Veuillez entrer un nom',
+        'toast-age-required': 'Veuillez entrer un âge valide',
+        'toast-link-copied': 'Lien copié',
         'footer-message': 'Fait avec amour 💖 juste pour toi',
         
         wishes: [
@@ -350,6 +378,10 @@ const translations = {
         'age-today': 'Jahre alt!',
         'btn-replay': 'Feier Wiederholen',
         'btn-customize': 'Anpassen',
+        'btn-share': 'Link Teilen',
+        'toast-name-required': 'Bitte gib einen Namen ein',
+        'toast-age-required': 'Bitte gib ein gültiges Alter ein',
+        'toast-link-copied': 'Link kopiert',
         'footer-message': 'Mit Liebe gemacht 💖 nur für dich',
         
         wishes: [
@@ -395,6 +427,10 @@ const translations = {
         'age-today': 'اليوم!',
         'btn-replay': 'إعادة الاحتفال',
         'btn-customize': 'تخصيص',
+        'btn-share': 'مشاركة الرابط',
+        'toast-name-required': 'الرجاء إدخال اسم',
+        'toast-age-required': 'الرجاء إدخال عمر صحيح',
+        'toast-link-copied': 'تم نسخ الرابط',
         'footer-message': 'صُنع بحب 💖 خصيصاً لك',
         
         wishes: [
@@ -440,6 +476,10 @@ const translations = {
         'age-today': '岁了！',
         'btn-replay': '重播庆祝',
         'btn-customize': '自定义',
+        'btn-share': '分享链接',
+        'toast-name-required': '请输入姓名',
+        'toast-age-required': '请输入有效年龄',
+        'toast-link-copied': '链接已复制',
         'footer-message': '用爱制作 💖 只为你',
         
         wishes: [
