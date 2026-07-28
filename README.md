@@ -61,9 +61,9 @@ Themes can be selected via:
 
 ### Share as a Link
 
-Simply share the URL with parameters:
+Simply share the URL with encoded parameters:
 ```
-https://root-ilyas.github.io/Birthday-Wish?name=Alex&age=30&theme=neon&lang=en
+https://root-ilyas.github.io/happy-birthday/?c=E0AKQ0MPe1xLVRtASEMYDwgBCxhKFkZbW0NXX1wWREAIQ0MPV14QSQ
 ```
 
 
